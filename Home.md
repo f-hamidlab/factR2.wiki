@@ -1,4 +1,4 @@
-# **Functional Annotation of Custom Transcriptomes in R v2**
+## **Functional Annotation of Custom Transcriptomes in R v2**
 
 <p align="center">
   <img src="https://github.com/f-hamidlab/factR2/blob/c3af13f3ba545f4d96acedae58f028ba62cedc4a/man/figures/factR2.png" width="450"/>
