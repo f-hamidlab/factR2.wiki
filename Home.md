@@ -4,9 +4,11 @@
   <img src="https://github.com/f-hamidlab/factR2/blob/c3af13f3ba545f4d96acedae58f028ba62cedc4a/man/figures/factR2.png" width="450"/>
 </p>
 
-**factR2** is a significant upgrade of its predecessor 
-[**factR**](https://fursham-h.github.io/factR/) package with user-friendly tools to work 
-with custom-assembled transcriptomes. Below are **factR2**'s key features:
+**factR2** is an R package with user-friendly tools to work
+with custom-assembled transcriptomes.  
+It is a significant upgrade of its predecessor package, [**factR**](https://fursham-h.github.io/factR/).
+
+Below are **factR2**'s key features:
 
 * Core features
   1. Matches gene information on custom transcriptomes to reference annotation
@@ -20,3 +22,8 @@ with custom-assembled transcriptomes. Below are **factR2**'s key features:
   1. Predicts protein domains on productively spliced transcripts
   2. Plots transcript architectures 
   3. Plots protein domain architectures
+
+
+
+significant upgrade of its predecessor 
+[**factR**](https://fursham-h.github.io/factR/)
