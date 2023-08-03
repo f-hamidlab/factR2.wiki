@@ -1,3 +1,0 @@
-- [Installing factR2](https://github.com/f-hamidlab/factR2/wiki/Installing-factR2)
-- [Using factR2](https://github.com/f-hamidlab/factR2/wiki/Using-factR2)
-- [List of functions]()
