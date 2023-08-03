@@ -23,5 +23,5 @@ Below are **factR2**'s key features:
   2. Plots transcript architectures 
   3. Plots protein domain architectures
 
-[Click here for instructions on downloading factR2.]()
-[Click here for instructions on using factR2.]()
+[Click here for instructions on downloading factR2.](https://github.com/f-hamidlab/factR2/wiki/Installing-factR2)
+[Click here for instructions on using factR2.](https://github.com/f-hamidlab/factR2/wiki/Using-factR2)
