@@ -23,7 +23,5 @@ Below are **factR2**'s key features:
   2. Plots transcript architectures 
   3. Plots protein domain architectures
 
-
-
-significant upgrade of its predecessor 
-[**factR**](https://fursham-h.github.io/factR/)
+[Click here for instructions on downloading factR2.]()
+[Click here for instructions on using factR2.]()
